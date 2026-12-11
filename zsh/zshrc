@@ -10,4 +10,4 @@ then
     pgrep i3 || exec ssh-agent startx
 fi
 
-eval "$(mise activate zsh)"
+(( $+commands[mise] )) && eval "$(mise activate zsh)"

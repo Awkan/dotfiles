@@ -4,15 +4,19 @@ echo -e "${blue} Install docker ...${default}"
 # SETTING UP REPOSITORY
 # =====================
 
-# Add Docker's official GPG Key
-sudo install -m 0755 -d /etc/apt/keyrings
-sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
-sudo chmod a+r /etc/apt/keyrings/docker.asc
+# Skip it when a Docker repository is already declared: two declarations with different
+# Signed-By make apt update fail.
+if ! grep -rqs download.docker.com /etc/apt/sources.list /etc/apt/sources.list.d/; then
+  # Add Docker's official GPG Key
+  sudo install -m 0755 -d /etc/apt/keyrings
+  sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+  sudo chmod a+r /etc/apt/keyrings/docker.asc
 
-# Set up stable repository for x86_64 / amd64
-echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
-  $(. /etc/os-release && echo "$VERSION_CODENAME") stable" \
-  | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+  # Set up stable repository for x86_64 / amd64
+  echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
+    $(. /etc/os-release && echo "$VERSION_CODENAME") stable" \
+    | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+fi
 
 # INSTALL DOCKER ENGINE - COMMUNITY
 # =================================
@@ -33,7 +37,7 @@ sudo usermod -aG docker $USER
 
 # CHECK INSTALLATION
 # ==================
-docker run hello-world
+sudo docker run hello-world
 
 # INSTALL PLUGINS
 # ===============

@@ -4,7 +4,7 @@ echo -e "${blue} Install zsh (with oh-my-zsh) config...${default}"
 
 # Install oh-my-zsh
 # TODO: Check GitHub ssh key existence
-wget https://github.com/robbyrussell/oh-my-zsh/raw/master/tools/install.sh -O - | zsh
+[[ -d $HOME/.oh-my-zsh ]] || sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" "" --unattended --keep-zshrc
 
 ZSH_CUSTOM=$HOME/.oh-my-zsh/custom
 ZSH_CUSTOM_PLUGINS=$ZSH_CUSTOM/plugins

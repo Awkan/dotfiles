@@ -13,11 +13,7 @@ export VISUAL="nvim"
 export XDG_CONFIG_HOME="$HOME"
 export TERM="rxvt-256color"
 
-export COMPOSER_HOME="$HOME/composer"
 # export TMUX_CONFIGDIR="$HOME/.tmuxp"
-
-# PATH for composer global install
-PATH="$HOME/composer/vendor/bin:$PATH"
 
 # # Install of global npm packages
 # export NPMPATH="$HOME/.node_modules"

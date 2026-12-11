@@ -1,5 +1,7 @@
 #!/bin/bash
 
+cd "$(dirname "$(readlink -f "$0")")"
+
 # Copy the default config file if not present already
 
 ############
@@ -51,7 +53,6 @@ fi
 . $DOTFILES/_install/install-fonts.sh
 . $DOTFILES/_install/install-xorg-server.sh
 
-command -v "composer" >/dev/null && . $DOTFILES/_install/install-composer.sh
 command -v "dunst" >/dev/null && . $DOTFILES/_install/install-dunst.sh
 command -v "i3" >/dev/null && . $DOTFILES/_install/install-i3.sh
 command -v "git" >/dev/null && . $DOTFILES/_install/install-git.sh

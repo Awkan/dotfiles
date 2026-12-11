@@ -9,6 +9,6 @@ chsh -s $(which zsh)
 
 # Install oh-my-zsh
 # TODO: Check GitHub ssh key existence
-wget https://github.com/robbyrussell/oh-my-zsh/raw/master/tools/install.sh -O - | zsh
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" "" --unattended --keep-zshrc
 
 echo -e "${green} ...Done${default}"

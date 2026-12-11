@@ -12,13 +12,12 @@ sudo apt install -y \
     make \
     maven \
     ripgrep \
-#    rxvt-unicode \
     software-properties-common \
     tmate \
     tmux \
     vim \
     wget \
-    wclip
+    xclip
 
 # Some more specific packages : PDF oriented
 sudo apt install -y \

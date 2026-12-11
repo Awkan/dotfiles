@@ -1,5 +1,7 @@
 #!/bin/bash
 
+cd "$(dirname "$(readlink -f "$0")")"
+
 source ./colors.sh
 
 ################
@@ -28,16 +30,16 @@ echo -e "${green} ...Done${default}"
 
 
 echo -e "${blue}Install packages / programs ...${default}"
-source ./$DOTFILES/_init/basic_packages.sh
-source ./$DOTFILES/_init/bitwarden.sh
-source ./$DOTFILES/_init/bruno.sh
-source ./$DOTFILES/_init/discord.sh
-source ./$DOTFILES/_init/docker.sh
-source ./$DOTFILES/_init/ngrok.sh
-source ./$DOTFILES/_init/npm.sh
-source ./$DOTFILES/_init/nvim.sh
-source ./$DOTFILES/_init/spotify.sh
-source ./$DOTFILES/_init/zsh.sh
+source ./_init/basic_packages.sh
+source ./_init/bitwarden.sh
+source ./_init/bruno.sh
+source ./_init/discord.sh
+source ./_init/docker.sh
+source ./_init/ngrok.sh
+source ./_init/mise.sh
+source ./_init/nvim.sh
+source ./_init/spotify.sh
+source ./_init/zsh.sh
 echo -e "${green} ...Done${default}"
 
 echo -e "${blue}Update system ...${default}"
