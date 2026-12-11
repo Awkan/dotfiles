@@ -10,7 +10,6 @@ sudo apt install -y \
     gnupg-agent \
     keychain \
     make \
-    maven \
     ripgrep \
     software-properties-common \
     tmate \
