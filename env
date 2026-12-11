@@ -11,7 +11,6 @@ export VISUAL="nvim"
 #export VIMCONFIG="$HOME/nvim"
 
 export XDG_CONFIG_HOME="$HOME"
-export TERM="rxvt-256color"
 
 # export TMUX_CONFIGDIR="$HOME/.tmuxp"
 
@@ -20,7 +19,4 @@ export TERM="rxvt-256color"
 # export NPMBIN="$HOME/.node_modules/bin"
 # PATH="$NPMBIN:$PATH"
 # export npm_config_prefix=~/.node_modules
-
-# Override ls colors
-eval "$(dircolors -b ~/.dircolors)"
 

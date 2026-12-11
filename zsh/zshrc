@@ -5,9 +5,4 @@ do
   source $file
 done
 
-if [[ "$(tty)" = "/dev/tty1" ]];
-then
-    pgrep i3 || exec ssh-agent startx
-fi
-
 (( $+commands[mise] )) && eval "$(mise activate zsh)"
