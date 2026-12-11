@@ -38,6 +38,7 @@ source ./_init/docker.sh
 source ./_init/ngrok.sh
 source ./_init/mise.sh
 source ./_init/nvim.sh
+source ./_init/orca.sh
 source ./_init/spotify.sh
 source ./_init/zsh.sh
 echo -e "${green} ...Done${default}"
