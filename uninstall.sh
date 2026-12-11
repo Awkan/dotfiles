@@ -35,6 +35,12 @@ remove_dir_if_empty() {
 echo -e ""
 echo -e "${red}Delete the dotfiles config...${default}"
 
+echo -e "${light_red}claude${default}"
+for file in CLAUDE.md RTK.md statusline.sh keybindings.json; do
+    remove_link "$HOME/.claude/$file"
+done
+remove_link "$HOME/.claude/rules/personal"
+
 echo -e "${light_red}git${default}"
 remove_link "$HOME/.gitconfig"
 remove_link "$HOME/.gitignore"

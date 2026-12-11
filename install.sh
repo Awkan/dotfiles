@@ -50,6 +50,7 @@ fi
 . $DOTFILES/uninstall.sh
 
 # Install
+command -v "claude" >/dev/null && . $DOTFILES/_install/install-claude.sh
 command -v "git" >/dev/null && . $DOTFILES/_install/install-git.sh
 command -v "nvim" >/dev/null && . $DOTFILES/_install/install-nvim.sh
 # TODO : Remove vim usage
