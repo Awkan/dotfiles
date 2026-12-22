@@ -36,7 +36,7 @@ echo -e ""
 echo -e "${red}Delete the dotfiles config...${default}"
 
 echo -e "${light_red}claude${default}"
-for file in CLAUDE.md RTK.md statusline.sh keybindings.json; do
+for file in CLAUDE.md statusline.sh keybindings.json; do
     remove_link "$HOME/.claude/$file"
 done
 remove_link "$HOME/.claude/rules/personal"

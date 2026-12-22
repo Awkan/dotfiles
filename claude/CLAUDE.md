@@ -1,5 +1,3 @@
-@RTK.md
-
 # My instructions win over skills
 
 What these files and `rules/` say wins over a skill, a plugin or any workflow you load later in the

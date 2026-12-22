@@ -5,7 +5,7 @@ echo -e "${blue}Install Claude Code config...${default}"
 mkdir -p "$HOME/.claude/rules"
 
 # ln refuses to replace a real file: move any existing one aside first.
-for file in CLAUDE.md RTK.md statusline.sh keybindings.json; do
+for file in CLAUDE.md statusline.sh keybindings.json; do
     ln -sfn "$DOTFILES/claude/$file" "$HOME/.claude/$file"
 done
 
