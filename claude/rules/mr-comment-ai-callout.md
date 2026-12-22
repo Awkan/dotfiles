@@ -9,4 +9,13 @@ note, an inline diff comment, a reply in a thread.
   comment was written by Claude, even though it is posted from my account.
 - **Language: a reply is in the language of the thread's first comment.** A new comment or thread
   follows the workflow you use, English when none says.
+- **Plain, natural English** (`plain-natural-english.md`). Before you show me a comment, read it
+  back as a fluent English speaker would: rewrite any sentence that sounds translated from French,
+  or that packs several facts into one line.
+- **Space it out only when it helps the reader**: a blank line between distinct points, a list for
+  several places or options. Never as a habit.
+- **A rewrite changes the form, not the content.** When you rework a comment's English or its
+  layout, never add a sentence (a summary, a "why it matters") and never drop a fact.
+- It applies to the comments a review skill drafts (`review-mr`), whatever its own template says:
+  the template sets the bold label and the order, not the wording.
 - It does not apply to the description I ask you to write when opening an MR or a PR.
