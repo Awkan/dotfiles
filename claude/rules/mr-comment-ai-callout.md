@@ -7,6 +7,9 @@ note, an inline diff comment, a reply in a thread.
   keep that marker and do not add a second one. Otherwise start with
   `🤖 _Auto-generated reply from Claude Code._`, then a blank line. The reader must know the
   comment was written by Claude, even though it is posted from my account.
+- **Answer an existing thread inside it.** When the subject already has a thread, post a reply in that
+  thread, never a new thread or a general note. On GitLab, a draft reply takes
+  `in_reply_to_discussion_id` and no `position`. Check afterwards that it landed in the thread.
 - **Language: a reply is in the language of the thread's first comment.** A new comment or thread
   follows the workflow you use, English when none says.
 - **Plain, natural English** (`plain-natural-english.md`). Before you show me a comment, read it
